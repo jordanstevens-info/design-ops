@@ -219,6 +219,9 @@ plugin is Claude Code only; Codex does not support output styles.
 - `be-brief` - terse, fragment-pattern replies with auto-clarity for security
   warnings, irreversible actions, and ambiguous multi-step sequences. Code,
   commits, and PRs stay normal.
+- `ponytail` - lazy senior dev mode. Climbs a do-less ladder (YAGNI, stdlib,
+  platform, existing deps, one line) before writing code, and stays strict on
+  validation, error handling, security, and accessibility.
 
 #### How To Start
 
@@ -242,3 +245,8 @@ primary instruction. Inspired by
 [this video](https://youtu.be/wijoYNiZq3M) comparing caveman to simply adding
 "be brief" to a prompt. Source skill:
 [caveman SKILL.md](https://github.com/JuliusBrussee/caveman/blob/main/plugins/caveman/skills/caveman/SKILL.md).
+
+`ponytail` is inspired by
+[ponytail](https://github.com/DietrichGebert/ponytail) by
+[DietrichGebert](https://github.com/DietrichGebert) - the lazy-senior-dev
+philosophy and do-less ladder.

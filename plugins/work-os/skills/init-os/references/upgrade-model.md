@@ -1,7 +1,8 @@
 # Upgrade Model
 
-`work-os:init-os` owns setup and upgrade writes. Local `work-os-audit` detects
-version drift and recommends running init-os, but audit does not modify files.
+`work-os:init-os` owns setup and upgrade writes. Local `work-os-refine` detects
+version drift through its inspect move and recommends running init-os, but that
+inspection does not modify files.
 
 ## Manifest
 
@@ -46,7 +47,7 @@ On upgrade:
 
 - Upgrade audit is read/propose first. Do not rewrite existing local skills
   until the user approves the exact action set.
-- Missing skill: propose install. `work-os-audit` is not special; install it
+- Missing skill: propose install. `work-os-refine` is not special; install it
   only after explicit approval.
 - Same skill: propose no file change.
 - Existing skill with local edits or mismatched `.agents`/`.claude` copies:

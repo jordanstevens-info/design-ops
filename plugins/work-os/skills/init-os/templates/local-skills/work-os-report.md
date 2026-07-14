@@ -53,8 +53,8 @@ If expected folders are missing, say they are not populated yet.
 - Never expose secrets, tokens, cookies, `.env`, private config, or credentials.
 - Never auto-publish to Slack, email, Confluence, Jira, or MCP destinations
   unless the user explicitly asks and the tool flow supports it.
-- Do not create feedback entries; use `work-os-feedback` for that.
-- Do not route system changes or graduation; use `work-os-reflect` for that.
+- Do not create feedback entries, route system changes, or perform
+  graduation; use `work-os-refine` for that.
 
 ## Maintenance
 

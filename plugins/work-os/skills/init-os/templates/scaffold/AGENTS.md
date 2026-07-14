@@ -70,7 +70,7 @@ to `context/knowledge/` or earned `standards.md`, corrections to
   before creating project `feedback/`.
 - Read the nearest feedback index only when feedback matters; do not scan every
   entry.
-- Use `work-os-feedback` and the nearest feedback template when drafting,
+- Use `work-os-refine` and the nearest feedback template when drafting,
   routing, synthesizing, or updating feedback.
 - Add rules directly to `AGENTS.md` only when short, strict, and needed before
   action. Route bulky rules to scoped standards or knowledge.
@@ -87,10 +87,9 @@ to `context/knowledge/` or earned `standards.md`, corrections to
 ## Local Skills
 
 - `work-os-prime` - read-only orientation.
-- `work-os-feedback` - feedback intake, routing, and synthesis.
 - `work-os-report` - reports and communication drafts.
-- `work-os-reflect` - self-improvement, maintenance, and graduation.
-- `work-os-audit` - read-only structural and routing checks.
+- `work-os-refine` - inspect, route feedback, graduate, and record; the
+  session self-improvement and structural-health loop.
 
 Every `AGENTS.md` scope needs sibling `CLAUDE.md`: `@AGENTS.md` plus
 Claude-only notes. Keep `.agents/skills/` and `.claude/skills/` in sync with

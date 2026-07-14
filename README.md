@@ -176,11 +176,10 @@ the repo stays the source of truth for code.
 
 - `work-os-prime` - read-only orientation
 - `work-os-report` - sourced reports and communication drafts
-- `work-os-feedback` - signal intake and routing
-- `work-os-reflect` - session learning and approved maintenance
-- `work-os-audit` - read-only structural health checks
+- `work-os-refine` - inspect, route feedback, graduate, and record; the session
+  self-improvement and structural-health loop
 
-Audit is the diagnostic primitive. Feedback and reflect can use audit findings;
+Refine's inspect move is the read-only diagnostic; it writes only on approval.
 `init-os` owns setup and upgrade writes.
 
 ### live-canvas

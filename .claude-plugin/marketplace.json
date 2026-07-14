@@ -20,7 +20,7 @@
     {
       "name": "work-os",
       "source": "./plugins/work-os",
-      "description": "Initialize and upgrade a local Work OS with branch-safe setup, version manifests, and local prime/report/feedback/reflect/audit skills"
+      "description": "Initialize and upgrade a local Work OS with branch-safe setup, version manifests, and local prime/report/refine skills"
     },
     {
       "name": "output-styles",

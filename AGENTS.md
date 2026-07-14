@@ -28,8 +28,8 @@ templates loaded by host CLIs on install.
 - `live-canvas`: a single skill providing an infinite canvas of live iframe
   artboards for multi-viewport review and branch comparison.
 - `work-os`: one public `init` skill that initializes or upgrades local
-  Work OS folders, writes version manifests, and installs local prime, report, feedback, reflect,
-  and audit skills.
+  Work OS folders, writes version manifests, and installs local prime, report,
+  and refine skills.
 
 ## Working in This Repo
 

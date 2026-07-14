@@ -52,5 +52,5 @@ unchanged or approved local files. Preserve local edits by default.
 ## Audit Mode
 
 Use read-only audit before risky setup or upgrade. The audit checklist may be
-run by this init-os skill before local `work-os-audit` exists. Once installed,
-`work-os-audit` owns recurring health checks.
+run by this init-os skill before local `work-os-refine` exists. Once installed,
+`work-os-refine` owns recurring health checks through its inspect move.

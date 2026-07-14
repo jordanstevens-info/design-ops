@@ -57,30 +57,25 @@ artifact.
 
 Use it when you want to:
 
-- choose the next design move from unclear input
-- scope a problem, research plan, QA plan, or competitive scan
+- frame a problem, research plan, QA plan, or competitive scan (and capture ideas)
 - prototype a coded option study or product facsimile
 - make production-code design changes with branch and test discipline
 - run design-system evals, acceptance scenarios, or design reviews
-- package Jira updates, MRs, demos, presentations, or team updates
+- draft a deliverable: Jira ticket, MR, demo, preso, report, or team update
 
 #### How To Start
 
-Use `workflow` when the route is unclear:
+Name the move you want — the six skills trigger from what you ask:
 
 ```text
-Use Design workflow to help me choose the next design move.
-```
-
-Use focused skills when the next move is known:
-
-```text
-Use Design to scope this problem.
+Use Design to scope this problem. (frame it, or park an idea)
 Prototype this idea as a coded option study.
 Evaluate this prototype against the design system.
 Review this MR for design acceptance.
-Package this design branch for an MR.
+Draft an MR from this design branch. (or a ticket, demo, preso, report, or update)
 ```
+
+When the next move is unclear, start with `scope` to frame the problem.
 
 #### Artifact Loop
 

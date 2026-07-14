@@ -103,17 +103,12 @@ suspected C4 data stops as `Prohibited`.
 
 #### Skills
 
-- `workflow` - route unclear work and choose the next skill
-- `scope` - design scopes, research plans, QA plans, competitive scans
+- `scope` - frame the problem; design scopes, research/QA plans, competitive scans, idea capture
 - `prototype` - coded option studies and product facsimiles
 - `engineer` - production-code design changes with verification
-- `eval` - design-system evals, acceptance scenarios, smoke/quick/full evals
-- `review` - MRs, branches, prototypes, tickets, Figma/static designs
-- `create-backlog` - backlog-ready ticket content
-- `create-mr` - MR title, body, file list, and test plan
-- `create-demo` - async walkthrough package and feedback ask
-- `create-preso` - design story package, one-pager, outline, demo script
-- `slack-update` - copy-pasteable team updates
+- `eval` - design-system evals, acceptance scenarios, smoke/quick/full and system-performance eval loops
+- `review` - acceptance review of MRs, branches, prototypes, tickets, Figma/static designs
+- `draft` - deliverables for any audience/destination: tickets, MRs, demos, presos, reports, updates (draft-first)
 
 The plugin exposes focused skills, not command shims. Shared references define
 the artifact loop, ideas, data handling, design-system acceptance, and

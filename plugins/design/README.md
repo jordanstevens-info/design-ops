@@ -1,39 +1,35 @@
 # Design
 
 Design is the core workflow plugin for non-linear design work inside and
-outside production codebases. It supports scoping, prototyping, engineering,
-eval, review, design acceptance, feedback reports, Jira/backlog updates, MR
-packaging, async demo packages, design story presos, idea capture, and team
-updates. It also carries resonant-frequency framing as a workflow lens for
-finding the project thread, metrics, guardrails, and decision rule.
+outside production codebases. It supports idea capture and scoping, prototyping,
+engineering, eval, review, design acceptance, feedback reports, and drafting
+delivery artifacts (tickets, MRs, demos, presos, reports, and team updates). It
+also carries resonant-frequency framing as a workflow lens for finding the
+project thread, metrics, guardrails, and decision rule.
 
 ## Skills
 
-- `workflow`: orient open-ended design work, capture ideas, choose a recipe,
-  and route into the right next skill.
-- `scope`: create designer-owned scope artifacts, research plans, QA plans, or
-  competitive analysis.
+- `scope`: frame the problem and create designer-owned scope artifacts,
+  research plans, QA plans, or competitive analysis; also the home for idea
+  capture.
 - `prototype`: create or revise sandbox, production-facsimile, or repo-backed
   prototypes.
 - `engineer`: work in the real codebase with `.design/`, branch discipline,
   verification, tokens, accessibility, and changelog.
-- `eval`: run design-system evals, acceptance scenarios, smoke/quick/full
-  evals, and system-performance checks.
+- `eval`: build and run design-system evals, acceptance scenarios,
+  smoke/quick/full evals, and system-performance eval loops.
 - `review`: classify the target first, then review MRs, branches, prototypes,
-  tickets, Figma/static work, or another designer's work.
-- `create-backlog`: draft or revise Jira/backlog-ready ticket content from design artifacts.
-- `create-mr`: create an MR package from a design branch. It does not merge,
-  deploy, or create an MR through an API.
-- `create-demo`: create an async demo package with recording outline, demo
-  links, feedback questions, and distribution blurb.
-- `create-preso`: create a design story package under `.design/presos/<topic>/`
-  when repo-backed.
-- `slack-update`: write a copy-pasteable update. It never auto-publishes.
+  tickets, Figma/static work, or another designer's work for acceptance.
+- `draft`: author a deliverable for an audience or destination — a Jira/backlog
+  ticket, MR package, async demo, design-story preso, report/doc, or team
+  update. Draft-first across Jira, GitLab/GitHub, Figma, Confluence, and Slack;
+  it never auto-publishes, merges, or sends.
 
 ## Workflow Model
 
-The public surface is focused skills plus one workflow router. Shared doctrine lives in
-`references/` and artifact templates live in `templates/`.
+The public surface is six focused skills, no router — routing lives in skill
+trigger descriptions and in the `artifact-loop.md` recipes. Shared doctrine
+lives in `references/` and artifact templates live in `templates/`.
 
 Skill files link to shared assets with paths relative to the directory containing
 their `SKILL.md`. If a host installs or exposes a skill from a rewritten

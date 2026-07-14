@@ -1,8 +1,8 @@
 # Communication Work
 
-`slack-update` composes a copy-pasteable Slack update summarizing design work
-across the current session. It gathers context from git, `.design/`, Figma,
-Jira, Confluence, and other touched services when available.
+`draft` (update target) composes a copy-pasteable Slack or team update
+summarizing design work across the current session. It gathers context from git,
+`.design/`, Figma, Jira, Confluence, and other touched services when available.
 
 Final authorship stays with the user. Never auto-publish through Slack, MCP
 tools, messaging APIs, or webhooks.

@@ -38,7 +38,7 @@ Use `../../templates/output/output-contract.md` for non-trivial outputs and
 writing external systems, or pushing branches.
 
 Hard boundary: do not create, suggest, or start MR work. That belongs to the
-`create-mr` skill only when the user asks for MR packaging.
+`draft` skill (MR target) only when the user asks for MR packaging.
 
 Output changed files, verification evidence, how the change advances the
 resonant frequency when one exists, changelog/design-context updates,

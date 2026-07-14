@@ -46,14 +46,14 @@ Use these names in run manifests and reports:
 | `idea-parking` | idea is worth saving but not acting on yet | `idea capture` |
 | `idea-to-options` | idea needs exploration before commitment | `idea capture -> scope -> prototype -> eval -> feedback report` |
 | `idea-to-research` | idea rests on an untested assumption | `idea capture -> research packet -> validation plan -> feedback report` |
-| `idea-to-ticket` | idea or rough ask needs framing before delivery | `idea capture -> scope -> prototype -> eval -> validation -> create-backlog` |
+| `idea-to-ticket` | idea or rough ask needs framing before delivery | `idea capture -> scope -> prototype -> eval -> validation -> draft (ticket)` |
 | `prototype-smoke-eval` | prototype needs a fast independent quality check before more work | `prototype -> smoke eval -> feedback report when needed` |
 | `design-change-smoke-eval` | branch, Figma comp, or UI change needs a quick design-risk scan | `smoke eval -> review or engineer when needed` |
-| `artifact-routing-smoke-eval` | workflow route may be wrong or evidence is ambiguous | `workflow -> smoke eval -> reroute or proceed` |
-| `async-demo` | artifact needs one-way stakeholder walkthrough and feedback | `create-demo -> slack-update or feedback report when needed` |
-| `build-to-acceptance` | built branch/MR needs design acceptance | `review -> design-system acceptance -> feedback report -> engineer or create-mr` |
+| `routing-smoke-eval` | next move is ambiguous or evidence is unclear | `smoke eval -> proceed or pick a different skill` |
+| `async-demo` | artifact needs one-way stakeholder walkthrough and feedback | `draft (demo) -> draft (update) or feedback report when needed` |
+| `build-to-acceptance` | built branch/MR needs design acceptance | `review -> design-system acceptance -> feedback report -> engineer or draft (MR)` |
 | `prototype-to-validation` | prototype exists before requirements | `scope backfill -> research packet -> validation plan -> feedback report` |
-| `mr-design-review` | MR/PR is ready for design review | `design-system acceptance -> design review -> MR feedback -> create-mr when requested` |
+| `mr-design-review` | MR/PR is ready for design review | `design-system acceptance -> design review -> MR feedback -> draft (MR) when requested` |
 | `post-launch-redesign` | shipped UI or analytics evidence starts the run | `evidence review -> findings -> scope -> ticket or prototype` |
 
 If no recipe fits, state `custom` and list the selected sequence.
@@ -64,7 +64,7 @@ Recipe steps map to skills, references, and templates:
 
 | Step | Use |
 |---|---|
-| `idea capture` | `skills/workflow`, `references/ideas.md`, and `templates/ideas/idea-entry.md`; use `.design/ideas.md` only when repo-backed and a real entry exists |
+| `idea capture` | `skills/scope`, `references/ideas.md`, and `templates/ideas/idea-entry.md`; use `.design/ideas.md` only when repo-backed and a real entry exists |
 | `scope` | `skills/scope` with `templates/scope/design-scope.md` |
 | `scope backfill` | `skills/scope` with `templates/scope/scope-backfill.md` |
 | `prototype` | `skills/prototype` |
@@ -79,9 +79,12 @@ Recipe steps map to skills, references, and templates:
 | `feedback report` | `templates/feedback/feedback-report.md` |
 | `system-performance report` | `references/system-performance.md`, `templates/eval/system-performance-report.md`, and `templates/eval/skill-scenario-set.md` for scenario-set use |
 | `engineer` | `skills/engineer` |
-| `create-backlog` | `skills/create-backlog` |
-| `create-mr` | `skills/create-mr` |
-| `create-demo` | `skills/create-demo`, `references/demo-work.md`, and `templates/demo/` |
+| `draft (ticket)` | `skills/draft`, `references/ticket-work.md`, and `templates/ticket/jira-ticket.md` |
+| `draft (MR)` | `skills/draft`, `references/mr-package.md`, and `templates/mr/mr-description.md` |
+| `draft (demo)` | `skills/draft`, `references/demo-work.md`, and `templates/demo/` |
+| `draft (preso)` | `skills/draft`, `references/design-story.md`, and `templates/preso/` |
+| `draft (doc)` | `skills/draft`, `references/doc-work.md`, and `templates/doc/report.md` |
+| `draft (update)` | `skills/draft` and `references/communication-work.md` |
 
 ## Shared Output Fields
 

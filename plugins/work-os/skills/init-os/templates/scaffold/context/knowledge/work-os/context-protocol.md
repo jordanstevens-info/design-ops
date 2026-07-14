@@ -98,7 +98,7 @@ root/
     resources/           # shared reusable inputs consumed by local work
     plans/               # shared planning drafts and approved plans
     log/                 # dated receipts for shareable Work OS changes
-  .agents/skills/        # prime, feedback, report, reflect, future OS workflows
+  .agents/skills/        # prime, report, refine, future OS workflows
 
 personal/                # tracked solo-mode personal layer; can be ignored for team distribution
   AGENTS.md              # local user router and overrides
@@ -284,13 +284,13 @@ Skills live beside the context they operate on.
     inspect-context/
     summarize-source/
     update-state/
-    work-os-feedback/
+    route-feedback/
     route-unregistered/
 
   workflows/
     prime/
     report/
-    reflect/
+    refine/
     design-engineer/
     create-ticket/
     create-mr/
@@ -332,7 +332,7 @@ project outcomes. Route by subject, not source:
 
 ```text
 feedback signal
--> classified by `work-os-feedback`
+-> classified by `work-os-refine`
 -> feedback captured near its subject, in a log, or drafted template
 -> indexed in the nearest feedback README when agents should notice it
 -> promoted into knowledge when durable

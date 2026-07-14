@@ -13,9 +13,7 @@
   "skills": {
     "work-os-prime": "0.1.0",
     "work-os-report": "0.1.0",
-    "work-os-feedback": "0.2.0",
-    "work-os-reflect": "0.2.0",
-    "work-os-audit": "0.1.0"
+    "work-os-refine": "0.1.0"
   },
   "profilePacks": []
 }

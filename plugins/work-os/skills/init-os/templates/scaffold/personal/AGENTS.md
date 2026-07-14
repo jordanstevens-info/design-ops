@@ -37,7 +37,7 @@ Keep `AGENTS.md` and `memory.md` under 4,500 characters. If this router grows
 past the cap, extract durable truth to local knowledge, corrections to
 feedback, or repeatable behavior to a skill.
 
-Use `work-os-feedback` for received feedback intake and routing. Keep raw review
+Use `work-os-refine` for received feedback intake and routing. Keep raw review
 source material in `personal/references/hr/`; route synthesized growth themes to
 `personal/feedback/` and only promote them to goals or tasks when action is
 earned.

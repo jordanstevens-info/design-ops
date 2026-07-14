@@ -103,7 +103,7 @@ feedback signal
 ```
 
 When answering where feedback should go, include the draft step: use
-`work-os-feedback` and the nearest feedback template when drafting the feedback
+`work-os-refine` and the nearest feedback template when drafting the feedback
 proposal. Route by subject, not source: OS-level feedback goes to
 `context/feedback/`, personal growth feedback goes to `personal/feedback/`,
 raw HR source material goes to `personal/references/hr/`, and project feedback
@@ -136,10 +136,10 @@ Decision rules:
 - If it is branch-scoped design engineering context for a workflow that
   explicitly requires `.design/`, keep it there unless it becomes durable.
 
-Bootstrapping note: `work-os-feedback` is allowed before two manual repetitions
-because its procedural shape is known and it exists to prevent inconsistent
-feedback capture. `work-os-reflect` remains the workflow for self-improvement,
-maintenance, and graduation proposals.
+Bootstrapping note: `work-os-refine`'s feedback-routing move is allowed before
+two manual repetitions because its procedural shape is known and it exists to
+prevent inconsistent feedback capture. Its graduation move remains the workflow
+for self-improvement, maintenance, and graduation proposals.
 
 ### Skill portability
 
@@ -211,14 +211,15 @@ Flip `status` in `scope.md` to `shipped` or `archived`. The project folder
 stays in place inside the workspace as durable history. `story.md` becomes a
 finished case study; pieces graduate into portfolio material as appropriate.
 
-## Feedback And Reflect
+## Refine
 
-Use `work-os-feedback` when the task is direct feedback intake,
-classification, routing, synthesis, status updates, merge/drop decisions, or
-application. It processes the signal and proposes where it belongs.
+`work-os-refine` runs one loop: inspect, route, graduate, record. Its
+feedback-routing move handles direct feedback intake, classification, routing,
+synthesis, status updates, merge/drop decisions, or application — processing
+the signal and proposing where it belongs.
 
-Run `work-os-reflect` after meaningful sessions, corrections, retros, or
-end-of-day close. Its job is to filter the session for Work OS
+Run `work-os-refine` after meaningful sessions, corrections, retros, or
+end-of-day close. Its graduation move filters the session for Work OS
 self-improvement, graduation opportunities, log/task/scope/knowledge proposals,
 and maintenance. It also reviews **unregistered work** introduced during the
 session — folders or files not represented in `AGENTS.md`, `personal/AGENTS.md`,

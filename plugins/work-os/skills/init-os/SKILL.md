@@ -12,8 +12,8 @@ description: >
 
 Initialize or upgrade a local Work OS. This marketplace skill is an installer,
 migrator, and upgrade planner. Daily Work OS work should happen through the
-local skills it installs: `work-os-prime`, `work-os-report`,
-`work-os-feedback`, `work-os-reflect`, and `work-os-audit`.
+local skills it installs: `work-os-prime`, `work-os-report`, and
+`work-os-refine`.
 
 Path resolution: resolve `references/` and `templates/` from the directory
 containing this `SKILL.md`. If a host installs or exposes this skill from a
@@ -92,9 +92,8 @@ these locations in order:
      -maxdepth 2 -type f -name '*.md' -print
    ```
 
-Use the directory that contains `work-os-prime.md`, `work-os-report.md`,
-`work-os-feedback.md`, `work-os-reflect.md`, and `work-os-audit.md` as the local
-skill template root. Resolve the manifest template from the same skill root at
+Use the directory that contains `work-os-prime.md`, `work-os-report.md`, and
+`work-os-refine.md` as the local skill template root. Resolve the manifest template from the same skill root at
 `templates/work-os/manifest.template.json` when present.
 
 Once the local-skills root is found, resolve the scaffold layer at the same
@@ -162,13 +161,13 @@ Git-tracked target:
 
 ```text
 Found:
-  Mode:     upgrade (manifest v0.2.0, 3 skills installed)
+  Mode:     upgrade (manifest v0.2.0, 2 skills installed)
   Manifest: context/knowledge/work-os/manifest.json — present
   Git:      branch `main`, tree clean — recommend new branch `work-os/<slug>`
-  Skills:   work-os-report template-newer, work-os-audit missing
+  Skills:   work-os-report template-newer, work-os-refine missing
 
 Proposed: create branch `work-os/<slug>`, upgrade work-os-report, install
-work-os-audit, update manifest.
+work-os-refine, update manifest.
 
 Options:
 1. Approve branch-backed update
@@ -230,7 +229,7 @@ Before proposing any template-based local skill change:
    `keep local`, `replace from template`, or `merge manually`.
 7. Ask for approval before installing, replacing, or merging any local skill.
    Do not treat `upgrade` as blanket permission to rewrite existing skills.
-8. Treat `work-os-audit` like any other missing skill: propose install and wait
+8. Treat `work-os-refine` like any other missing skill: propose install and wait
    for explicit approval.
 
 ## Install Or Upgrade
@@ -288,13 +287,11 @@ When approved:
 
 - `work-os-prime` - read-only orientation.
 - `work-os-report` - sourced reports and communication drafts.
-- `work-os-feedback` - feedback signal intake and routing.
-- `work-os-reflect` - session learning, graduation, and approved maintenance.
-- `work-os-audit` - read-only structural and rule compliance inspection.
+- `work-os-refine` - one loop (inspect, route feedback, graduate, record) for
+  structural health, feedback routing, and session self-improvement.
 
-`work-os-feedback` and `work-os-reflect` may use audit findings as evidence.
-`work-os-audit` never writes; `work-os-reflect` or `work-os:init-os` owns approved
-changes after an audit.
+`work-os-refine` is proposal-first: its inspect move is read-only, and it writes
+only on approval. `work-os:init-os` owns setup and upgrade writes.
 
 ## Stop Conditions
 

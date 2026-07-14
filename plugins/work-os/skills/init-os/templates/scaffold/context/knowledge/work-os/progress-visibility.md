@@ -58,7 +58,7 @@ the nearest valuable finish move.
   formats.
 - `work-os-prime` uses recent movement, remaining focus, and meeting-aware
   timing to choose the next useful focus without becoming a report.
-- `work-os-reflect` checks whether Work OS made movement and remaining focus
+- `work-os-refine` checks whether Work OS made movement and remaining focus
   visible, then routes durable fixes to knowledge, templates, or skills.
 - A plugin upgrade can later make this opt-in across installed Work OS
   instances; the local task model should not change just to support display.

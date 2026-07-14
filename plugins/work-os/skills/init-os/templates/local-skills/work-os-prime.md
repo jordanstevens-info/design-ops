@@ -70,5 +70,5 @@ Triage Items
 
 Number only actionable handles. Drop empty sections. Do not draft structured
 reports or communications; that belongs to `work-os-report`. Do not propose
-feedback entries; that belongs to `work-os-feedback`. Do not propose log
-entries or cleanup actions; that belongs to `work-os-reflect`.
+feedback entries, log entries, or cleanup actions; that belongs to
+`work-os-refine`.

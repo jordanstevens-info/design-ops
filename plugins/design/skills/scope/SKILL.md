@@ -1,20 +1,21 @@
 ---
 name: scope
 description: >
-  Create designer-owned planning artifacts for design work: design
-  scope, research plan, QA plan, competitive-analysis brief, or team-facing
-  design plan. Also use for scope backfill when an existing prototype, branch,
-  MR, or stakeholder artifact lacks problem framing, target users, decision
-  criteria, or evidence. Do not use for Jira/backlog ticket creation,
-  MR packaging, prototyping, production code changes, acceptance review, or
-  processing C4 data.
+  Frame design work and create designer-owned planning artifacts: capture or park
+  an idea, then shape a design scope, research plan, QA plan, competitive-analysis
+  brief, or team-facing design plan. Also use for scope backfill when an existing
+  prototype, branch, MR, or stakeholder artifact lacks problem framing, target
+  users, decision criteria, or evidence. Do not use for Jira/backlog ticket
+  creation, MR packaging, prototyping, production code changes, acceptance review,
+  or processing C4 data.
 ---
 
 # Scope
 
-Create a shareable design planning artifact. Use `.design/` context if present,
-but do not require bootstrap unless the user asks to scope repo-backed
-implementation work.
+Frame the problem and create a shareable design planning artifact. This is also
+the home for idea capture: park a rough idea, then shape it toward direction when
+it earns weight. Use `.design/` context if present, but do not require bootstrap
+unless the user asks to scope repo-backed implementation work.
 
 Path resolution: resolve relative reference and template paths from the
 directory containing this `SKILL.md`. If a host installs or exposes this skill
@@ -26,6 +27,7 @@ Read:
 
 - `../../references/artifact-loop.md`
 - `../../references/data-handling.md`
+- `../../references/ideas.md` when capturing, parking, or promoting an idea
 - `../../references/design-scope.md`
 - `../../references/resonant-frequency.md`
 - `../../references/research-validation.md` when creating research or
@@ -34,9 +36,10 @@ Read:
 - `../../references/context-bootstrap.md` only when repo-backed bootstrap is
   required or requested
 
-Use templates from `../../templates/scope/`; use shared packet/report templates
-from `../../templates/input/`, `../../templates/run/`,
-`../../templates/research/`, `../../templates/validation/`,
+Use templates from `../../templates/scope/`; use
+`../../templates/ideas/idea-entry.md` when capturing or parking an idea; use
+shared packet/report templates from `../../templates/input/`,
+`../../templates/run/`, `../../templates/research/`, `../../templates/validation/`,
 `../../templates/output/output-contract.md`,
 `../../templates/destination/destination-policy.md`, and
 `../../templates/feedback/` when the run needs lineage or handoff.

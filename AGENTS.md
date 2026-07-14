@@ -20,11 +20,11 @@ templates loaded by host CLIs on install.
 
 ## Plugins
 
-- `design`: one design workflow plugin with `workflow` plus focused skills for
-  scope, prototype, engineer, eval, review, create-backlog, create-mr, create-demo,
-  create-preso, and slack-update. It preserves `.design` context bootstrapping, adds the
-  artifact-loop contract, idea capture, and detailed doctrine in shared
-  references.
+- `design`: one design workflow plugin with six focused skills — scope,
+  prototype, engineer, eval, review, and draft (one destination-aware authoring
+  skill for tickets, MRs, demos, presos, reports, and updates). It preserves
+  `.design` context bootstrapping, adds the artifact-loop contract, idea capture
+  in scope, and detailed doctrine in shared references.
 - `live-canvas`: a single skill providing an infinite canvas of live iframe
   artboards for multi-viewport review and branch comparison.
 - `work-os`: one public `init` skill that initializes or upgrades local

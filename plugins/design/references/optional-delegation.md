@@ -56,6 +56,5 @@ production gaps.
 
 ## Artifact Skills
 
-Do not use subagents by default for `scope`, `create-backlog`, `create-mr`,
-`create-preso`, or `slack-update`. These are artifact synthesis workflows, and
-delegation usually adds more process than value.
+Do not use subagents by default for `scope` or `draft`. These are artifact
+synthesis workflows, and delegation usually adds more process than value.

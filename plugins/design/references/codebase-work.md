@@ -2,8 +2,8 @@
 
 `engineer` implements design work in the real codebase on a `design/<topic>`
 branch. It preserves branch-scoped `.design/` context, verifies the work, and
-stops before MR packaging. The user invokes `create-mr`, `create-backlog`, or
-`slack-update` separately when ready.
+stops before MR packaging. The user invokes `draft` (MR, ticket, or update
+target) separately when ready.
 
 ## Shortcuts
 
@@ -31,8 +31,8 @@ stops before MR packaging. The user invokes `create-mr`, `create-backlog`, or
 - Suggest backlog tickets or next steps beyond the current task.
 - Reference MR/PR workflows in the final output.
 
-The handoff is explicit: `create-mr` packages a review branch, `create-backlog`
-drafts Jira/backlog-ready work, and `slack-update` drafts a team update.
+The handoff is explicit: `draft` packages a review branch (MR target), drafts
+Jira/backlog-ready work (ticket target), or drafts a team update (update target).
 
 ## Principles
 

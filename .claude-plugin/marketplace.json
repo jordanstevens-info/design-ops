@@ -10,7 +10,7 @@
     {
       "name": "design",
       "source": "./plugins/design",
-      "description": "Design workflow plugin for workflow routing, idea capture, scoping, prototyping, engineering, review, tickets, MR packages, async demos, design story presos, updates, and artifact-loop reporting"
+      "description": "Design workflow plugin for scoping and idea capture, prototyping, engineering, eval, review, and drafting delivery artifacts (tickets, MRs, demos, presos, reports, updates), with artifact-loop reporting"
     },
     {
       "name": "live-canvas",

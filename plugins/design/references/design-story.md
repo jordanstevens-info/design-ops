@@ -1,6 +1,6 @@
 # Design Story
 
-`create-preso` builds a presentation package around the design story.
+`draft` (preso target) builds a presentation package around the design story.
 
 ## Location
 

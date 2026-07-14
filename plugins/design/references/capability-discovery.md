@@ -12,6 +12,8 @@ Check for:
 - Storybook, browser, or visual regression tools when UI behavior needs runtime
   inspection.
 - Jira, GitHub, GitLab, or other issue/MR tools when packaging delivery work.
+- Confluence, Slack, or other doc/messaging tools when drafting or publishing a
+  report, doc, or team update to those destinations.
 - Analytics, research repositories, session replay, or survey tools when
   evidence is needed.
 - Local CLI tools when they are the fastest safe way to inspect or package work.
